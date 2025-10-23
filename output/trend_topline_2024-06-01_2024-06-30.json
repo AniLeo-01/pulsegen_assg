@@ -1,0 +1,1646 @@
+{
+  "start": "2024-06-01",
+  "end": "2024-06-30",
+  "topics": [
+    {
+      "topic_id": "68d0eb51",
+      "topic": "generic praise",
+      "total": 83
+    },
+    {
+      "topic_id": "ea7b5f32",
+      "topic": "overall positive experience",
+      "total": 45
+    },
+    {
+      "topic_id": "733857e6",
+      "topic": "late delivery",
+      "total": 27
+    },
+    {
+      "topic_id": "9ec2d346",
+      "topic": "app satisfaction",
+      "total": 25
+    },
+    {
+      "topic_id": "5204eec5",
+      "topic": "unresponsive customer support",
+      "total": 20
+    },
+    {
+      "topic_id": "90610181",
+      "topic": "poor delivery experience",
+      "total": 18
+    },
+    {
+      "topic_id": "1c960ea6",
+      "topic": "no specific feedback",
+      "total": 16
+    },
+    {
+      "topic_id": "1d713bc7",
+      "topic": "negative experience",
+      "total": 16
+    },
+    {
+      "topic_id": "86b69d79",
+      "topic": "order canceled by platform",
+      "total": 15
+    },
+    {
+      "topic_id": "de684fc9",
+      "topic": "app quality issues",
+      "total": 15
+    },
+    {
+      "topic_id": "1a4c021d",
+      "topic": "poor service quality",
+      "total": 13
+    },
+    {
+      "topic_id": "8e86177e",
+      "topic": "app dissatisfaction",
+      "total": 12
+    },
+    {
+      "topic_id": "c960a934",
+      "topic": "wrong item delivered",
+      "total": 12
+    },
+    {
+      "topic_id": "ebb1c7b4",
+      "topic": "product praise",
+      "total": 12
+    },
+    {
+      "topic_id": "507f8911",
+      "topic": "app fraud accusation",
+      "total": 11
+    },
+    {
+      "topic_id": "853a5904",
+      "topic": "poor app experience",
+      "total": 11
+    },
+    {
+      "topic_id": "a36d0421",
+      "topic": "poor delivery operations",
+      "total": 11
+    },
+    {
+      "topic_id": "ddc3f369",
+      "topic": "delivery partner misconduct",
+      "total": 11
+    },
+    {
+      "topic_id": "da9f23f5",
+      "topic": "poor overall service quality",
+      "total": 10
+    },
+    {
+      "topic_id": "3183e32a",
+      "topic": "order not received",
+      "total": 9
+    },
+    {
+      "topic_id": "ab8c9a11",
+      "topic": "poor delivery partner service",
+      "total": 9
+    },
+    {
+      "topic_id": "cc163985",
+      "topic": "order cancellation issues",
+      "total": 8
+    },
+    {
+      "topic_id": "2102f347",
+      "topic": "order not delivered",
+      "total": 7
+    },
+    {
+      "topic_id": "358ea774",
+      "topic": "overall bad experience",
+      "total": 7
+    },
+    {
+      "topic_id": "65ef43fd",
+      "topic": "good service quality",
+      "total": 7
+    },
+    {
+      "topic_id": "a32fd73c",
+      "topic": "missing items in order",
+      "total": 7
+    },
+    {
+      "topic_id": "b9c91b81",
+      "topic": "poor food quality",
+      "total": 7
+    },
+    {
+      "topic_id": "d092877a",
+      "topic": "chronic delivery delays",
+      "total": 7
+    },
+    {
+      "topic_id": "04f83ef9",
+      "topic": "generic negative experience",
+      "total": 6
+    },
+    {
+      "topic_id": "d7b3756c",
+      "topic": "delivery service issues",
+      "total": 6
+    },
+    {
+      "topic_id": "e370cdb0",
+      "topic": "fast delivery",
+      "total": 6
+    },
+    {
+      "topic_id": "1459757f",
+      "topic": "cold food delivery",
+      "total": 5
+    },
+    {
+      "topic_id": "171fb405",
+      "topic": "app praise",
+      "total": 5
+    },
+    {
+      "topic_id": "3a1d6df2",
+      "topic": "poor product value",
+      "total": 5
+    },
+    {
+      "topic_id": "57a2e020",
+      "topic": "competitor preference",
+      "total": 5
+    },
+    {
+      "topic_id": "6204f174",
+      "topic": "instamart service complaints",
+      "total": 5
+    },
+    {
+      "topic_id": "abc8459d",
+      "topic": "unclear or nonspecific review",
+      "total": 5
+    },
+    {
+      "topic_id": "ad1e5b3e",
+      "topic": "wrong item delivered",
+      "total": 5
+    },
+    {
+      "topic_id": "d2374e9d",
+      "topic": "high delivery charges",
+      "total": 5
+    },
+    {
+      "topic_id": "dfb76b22",
+      "topic": "poor product quality",
+      "total": 5
+    },
+    {
+      "topic_id": "0809d35d",
+      "topic": "delivery service praised",
+      "total": 4
+    },
+    {
+      "topic_id": "104a4504",
+      "topic": "refund denial",
+      "total": 4
+    },
+    {
+      "topic_id": "15b892dd",
+      "topic": "poor customer support",
+      "total": 4
+    },
+    {
+      "topic_id": "2f1f6fc5",
+      "topic": "service worse than zomato",
+      "total": 4
+    },
+    {
+      "topic_id": "32e4ee35",
+      "topic": "unclear or off-topic review",
+      "total": 4
+    },
+    {
+      "topic_id": "5e121ac3",
+      "topic": "incorrect order delivered",
+      "total": 4
+    },
+    {
+      "topic_id": "6837e605",
+      "topic": "wrong or missing items",
+      "total": 4
+    },
+    {
+      "topic_id": "693bd70d",
+      "topic": "app uninstalled due to issues",
+      "total": 4
+    },
+    {
+      "topic_id": "8316d0b4",
+      "topic": "order cancellation after delay",
+      "total": 4
+    },
+    {
+      "topic_id": "97879e3b",
+      "topic": "delivery time complaints",
+      "total": 4
+    },
+    {
+      "topic_id": "98935405",
+      "topic": "fraud or scam",
+      "total": 4
+    },
+    {
+      "topic_id": "a3253afc",
+      "topic": "no delivery partner assigned",
+      "total": 4
+    },
+    {
+      "topic_id": "fc432752",
+      "topic": "delivery partner theft",
+      "total": 4
+    },
+    {
+      "topic_id": "0a15ccb4",
+      "topic": "delivery partner unavailable",
+      "total": 3
+    },
+    {
+      "topic_id": "0a2a54df",
+      "topic": "service unavailable in area",
+      "total": 3
+    },
+    {
+      "topic_id": "0ec0b49e",
+      "topic": "refund not received",
+      "total": 3
+    },
+    {
+      "topic_id": "278d5edd",
+      "topic": "promotions not honored",
+      "total": 3
+    },
+    {
+      "topic_id": "2811243c",
+      "topic": "repeated cancellations after wait",
+      "total": 3
+    },
+    {
+      "topic_id": "2d75613b",
+      "topic": "cash on delivery unavailable",
+      "total": 3
+    },
+    {
+      "topic_id": "40534064",
+      "topic": "good service experience",
+      "total": 3
+    },
+    {
+      "topic_id": "9d6b8c39",
+      "topic": "delivery partner unresponsive",
+      "total": 3
+    },
+    {
+      "topic_id": "aa95c151",
+      "topic": "vegetarian order contamination",
+      "total": 3
+    },
+    {
+      "topic_id": "ee26c1b1",
+      "topic": "product quality dissatisfaction",
+      "total": 3
+    },
+    {
+      "topic_id": "014ef7ef",
+      "topic": "delivery partner appreciation",
+      "total": 2
+    },
+    {
+      "topic_id": "07b552eb",
+      "topic": "charged despite delay",
+      "total": 2
+    },
+    {
+      "topic_id": "14d372f5",
+      "topic": "instamart spoiled items",
+      "total": 2
+    },
+    {
+      "topic_id": "1ac737c7",
+      "topic": "competitor comparison",
+      "total": 2
+    },
+    {
+      "topic_id": "1cb4ce54",
+      "topic": "location selection problem",
+      "total": 2
+    },
+    {
+      "topic_id": "1d99a5fe",
+      "topic": "address detection issues",
+      "total": 2
+    },
+    {
+      "topic_id": "23460bf4",
+      "topic": "app satisfaction",
+      "total": 2
+    },
+    {
+      "topic_id": "28f95ce4",
+      "topic": "service satisfaction",
+      "total": 2
+    },
+    {
+      "topic_id": "293f0515",
+      "topic": "order canceled due to call issues",
+      "total": 2
+    },
+    {
+      "topic_id": "37c8cb6a",
+      "topic": "high prices",
+      "total": 2
+    },
+    {
+      "topic_id": "43a5eebb",
+      "topic": "rider assignment delay",
+      "total": 2
+    },
+    {
+      "topic_id": "45822dca",
+      "topic": "empty or vague review",
+      "total": 2
+    },
+    {
+      "topic_id": "45eadb60",
+      "topic": "order processing failure",
+      "total": 2
+    },
+    {
+      "topic_id": "4ae4c0dc",
+      "topic": "incorrect weather surcharge",
+      "total": 2
+    },
+    {
+      "topic_id": "51ba0a7e",
+      "topic": "wrong recipient delivery",
+      "total": 2
+    },
+    {
+      "topic_id": "556d9c5d",
+      "topic": "rider not assigned",
+      "total": 2
+    },
+    {
+      "topic_id": "5b04117a",
+      "topic": "high prices despite discounts",
+      "total": 2
+    },
+    {
+      "topic_id": "6a2f4d54",
+      "topic": "insufficient food quantity",
+      "total": 2
+    },
+    {
+      "topic_id": "77b7b50b",
+      "topic": "fraudulent non-delivery",
+      "total": 2
+    },
+    {
+      "topic_id": "826f7ab9",
+      "topic": "non-delivery despite payment",
+      "total": 2
+    },
+    {
+      "topic_id": "87e75d44",
+      "topic": "restaurant service issues",
+      "total": 2
+    },
+    {
+      "topic_id": "8bb62969",
+      "topic": "empty or no feedback",
+      "total": 2
+    },
+    {
+      "topic_id": "8eee78fe",
+      "topic": "delivery delay",
+      "total": 2
+    },
+    {
+      "topic_id": "9089acee",
+      "topic": "gps and location issues",
+      "total": 2
+    },
+    {
+      "topic_id": "936e6b82",
+      "topic": "defective or unsatisfactory product",
+      "total": 2
+    },
+    {
+      "topic_id": "977a84b7",
+      "topic": "refund denied for missing items",
+      "total": 2
+    },
+    {
+      "topic_id": "9d479686",
+      "topic": "high cancellation fee",
+      "total": 2
+    },
+    {
+      "topic_id": "a68ac37d",
+      "topic": "customer interests ignored",
+      "total": 2
+    },
+    {
+      "topic_id": "a762f63b",
+      "topic": "good offers and value",
+      "total": 2
+    },
+    {
+      "topic_id": "af2091c9",
+      "topic": "high fees and pricing",
+      "total": 2
+    },
+    {
+      "topic_id": "afa748ef",
+      "topic": "wrong item or low quantity",
+      "total": 2
+    },
+    {
+      "topic_id": "afbca265",
+      "topic": "restaurant issues ignored",
+      "total": 2
+    },
+    {
+      "topic_id": "b2e682e0",
+      "topic": "inaccurate delivery time estimates",
+      "total": 2
+    },
+    {
+      "topic_id": "be6272d4",
+      "topic": "scam accusation",
+      "total": 2
+    },
+    {
+      "topic_id": "bf54eb17",
+      "topic": "order canceled without notice",
+      "total": 2
+    },
+    {
+      "topic_id": "c1f03920",
+      "topic": "otp login failure",
+      "total": 2
+    },
+    {
+      "topic_id": "ccc6626a",
+      "topic": "delivery unavailable but charged",
+      "total": 2
+    },
+    {
+      "topic_id": "ce7887c1",
+      "topic": "membership issues",
+      "total": 2
+    },
+    {
+      "topic_id": "d674d67e",
+      "topic": "high pricing",
+      "total": 2
+    },
+    {
+      "topic_id": "ddc50884",
+      "topic": "value for money deals",
+      "total": 2
+    },
+    {
+      "topic_id": "e2113b76",
+      "topic": "delivery partner misconduct",
+      "total": 2
+    },
+    {
+      "topic_id": "e4ef997f",
+      "topic": "service quality degradation",
+      "total": 2
+    },
+    {
+      "topic_id": "e5467556",
+      "topic": "membership benefits not honored",
+      "total": 2
+    },
+    {
+      "topic_id": "e70497ea",
+      "topic": "poor or defective product quality",
+      "total": 2
+    },
+    {
+      "topic_id": "ebe9b004",
+      "topic": "higher prices than competitors",
+      "total": 2
+    },
+    {
+      "topic_id": "f05c2e20",
+      "topic": "good coupons",
+      "total": 2
+    },
+    {
+      "topic_id": "f45d1c32",
+      "topic": "expired item delivery",
+      "total": 2
+    },
+    {
+      "topic_id": "f9a0ea04",
+      "topic": "poor food quality",
+      "total": 2
+    },
+    {
+      "topic_id": "fa584707",
+      "topic": "poor customer support resolution",
+      "total": 2
+    },
+    {
+      "topic_id": "fbb86ee7",
+      "topic": "neutral sentiment",
+      "total": 2
+    },
+    {
+      "topic_id": "00ab9d6a",
+      "topic": "product not as pictured",
+      "total": 1
+    },
+    {
+      "topic_id": "02d67f16",
+      "topic": "poor management and delivery system",
+      "total": 1
+    },
+    {
+      "topic_id": "049d4230",
+      "topic": "out of stock after confirmation",
+      "total": 1
+    },
+    {
+      "topic_id": "061987b9",
+      "topic": "timely delivery",
+      "total": 1
+    },
+    {
+      "topic_id": "06e4e204",
+      "topic": "single-rider multi-order request",
+      "total": 1
+    },
+    {
+      "topic_id": "06ed445f",
+      "topic": "cancellation process difficult",
+      "total": 1
+    },
+    {
+      "topic_id": "07250f30",
+      "topic": "unauthorized address change and charges",
+      "total": 1
+    },
+    {
+      "topic_id": "08dfb923",
+      "topic": "off-topic app reference",
+      "total": 1
+    },
+    {
+      "topic_id": "12d81844",
+      "topic": "regional service issues",
+      "total": 1
+    },
+    {
+      "topic_id": "13cf9a58",
+      "topic": "delivery partner refusal",
+      "total": 1
+    },
+    {
+      "topic_id": "142e1c1a",
+      "topic": "faster delivery than competitors",
+      "total": 1
+    },
+    {
+      "topic_id": "14432263",
+      "topic": "delivery instructions option",
+      "total": 1
+    },
+    {
+      "topic_id": "16a85380",
+      "topic": "poor food quality",
+      "total": 1
+    },
+    {
+      "topic_id": "18e4a75c",
+      "topic": "missing coupon code",
+      "total": 1
+    },
+    {
+      "topic_id": "1a22bcc2",
+      "topic": "order canceled due to delay",
+      "total": 1
+    },
+    {
+      "topic_id": "1aa9e03c",
+      "topic": "service bias and discrimination",
+      "total": 1
+    },
+    {
+      "topic_id": "1c19fc5d",
+      "topic": "service not responding",
+      "total": 1
+    },
+    {
+      "topic_id": "1e0a7108",
+      "topic": "app design issues",
+      "total": 1
+    },
+    {
+      "topic_id": "1e6cdabb",
+      "topic": "replacement denied for wrong items",
+      "total": 1
+    },
+    {
+      "topic_id": "1fffb7f8",
+      "topic": "high surcharges with membership",
+      "total": 1
+    },
+    {
+      "topic_id": "2120f95a",
+      "topic": "excessive fees and price markups",
+      "total": 1
+    },
+    {
+      "topic_id": "276cfbfb",
+      "topic": "no offers available",
+      "total": 1
+    },
+    {
+      "topic_id": "2aa5c2bb",
+      "topic": "misleading offer information",
+      "total": 1
+    },
+    {
+      "topic_id": "2bfe1a83",
+      "topic": "unfair cancellation policy",
+      "total": 1
+    },
+    {
+      "topic_id": "2d2b272b",
+      "topic": "rider availability check",
+      "total": 1
+    },
+    {
+      "topic_id": "2fdf1a52",
+      "topic": "misleading app claims",
+      "total": 1
+    },
+    {
+      "topic_id": "3119d5ff",
+      "topic": "useful for food ordering",
+      "total": 1
+    },
+    {
+      "topic_id": "32f9fa35",
+      "topic": "poor food temperature",
+      "total": 1
+    },
+    {
+      "topic_id": "334a9f6f",
+      "topic": "learning content quality issues",
+      "total": 1
+    },
+    {
+      "topic_id": "37d2d286",
+      "topic": "fluctuating delivery eta",
+      "total": 1
+    },
+    {
+      "topic_id": "38d883ed",
+      "topic": "upi payment failure",
+      "total": 1
+    },
+    {
+      "topic_id": "3aa6e094",
+      "topic": "service praise",
+      "total": 1
+    },
+    {
+      "topic_id": "3b05b612",
+      "topic": "referral reward not received",
+      "total": 1
+    },
+    {
+      "topic_id": "3b5abf1a",
+      "topic": "order cancellation difficulty",
+      "total": 1
+    },
+    {
+      "topic_id": "3c782f54",
+      "topic": "no post-order address change",
+      "total": 1
+    },
+    {
+      "topic_id": "3d4aefcb",
+      "topic": "post-update experience concerns",
+      "total": 1
+    },
+    {
+      "topic_id": "3d8c9b1c",
+      "topic": "local food discovery",
+      "total": 1
+    },
+    {
+      "topic_id": "3ee43f1a",
+      "topic": "overpricing or price gouging",
+      "total": 1
+    },
+    {
+      "topic_id": "3f089aae",
+      "topic": "editing app praise",
+      "total": 1
+    },
+    {
+      "topic_id": "42026eff",
+      "topic": "extra charge disputes",
+      "total": 1
+    },
+    {
+      "topic_id": "421c367f",
+      "topic": "missing features",
+      "total": 1
+    },
+    {
+      "topic_id": "42e02434",
+      "topic": "logout all devices feature",
+      "total": 1
+    },
+    {
+      "topic_id": "4579be59",
+      "topic": "incorrect food temperature",
+      "total": 1
+    },
+    {
+      "topic_id": "4786fa6c",
+      "topic": "app bugs and glitches",
+      "total": 1
+    },
+    {
+      "topic_id": "480dc366",
+      "topic": "refund and complaint issues",
+      "total": 1
+    },
+    {
+      "topic_id": "48218f0a",
+      "topic": "worker support and incentives",
+      "total": 1
+    },
+    {
+      "topic_id": "49298700",
+      "topic": "offer redemption instructions",
+      "total": 1
+    },
+    {
+      "topic_id": "499f8f9f",
+      "topic": "wrong delivery address by partner",
+      "total": 1
+    },
+    {
+      "topic_id": "4ef467c1",
+      "topic": "excessive notifications",
+      "total": 1
+    },
+    {
+      "topic_id": "4f76ca63",
+      "topic": "offer or coupon not applying",
+      "total": 1
+    },
+    {
+      "topic_id": "50469c5e",
+      "topic": "installation authentication error",
+      "total": 1
+    },
+    {
+      "topic_id": "52b4f49d",
+      "topic": "tipping issues",
+      "total": 1
+    },
+    {
+      "topic_id": "52e98d31",
+      "topic": "inferior to direct ordering",
+      "total": 1
+    },
+    {
+      "topic_id": "53d5fab5",
+      "topic": "automated support ticket closure",
+      "total": 1
+    },
+    {
+      "topic_id": "54baa69f",
+      "topic": "misleading discounts",
+      "total": 1
+    },
+    {
+      "topic_id": "55208d98",
+      "topic": "app crashes",
+      "total": 1
+    },
+    {
+      "topic_id": "5526afb5",
+      "topic": "price discrepancy at checkout",
+      "total": 1
+    },
+    {
+      "topic_id": "567c1e17",
+      "topic": "food order intent",
+      "total": 1
+    },
+    {
+      "topic_id": "57539a87",
+      "topic": "coupons not available",
+      "total": 1
+    },
+    {
+      "topic_id": "5805e857",
+      "topic": "no personal usage review",
+      "total": 1
+    },
+    {
+      "topic_id": "58c6f5f4",
+      "topic": "satisfactory ordering and tracking",
+      "total": 1
+    },
+    {
+      "topic_id": "592ff32f",
+      "topic": "cancellation for wrong address",
+      "total": 1
+    },
+    {
+      "topic_id": "59368c76",
+      "topic": "missed scheduled delivery",
+      "total": 1
+    },
+    {
+      "topic_id": "59f4e50d",
+      "topic": "increased free delivery threshold",
+      "total": 1
+    },
+    {
+      "topic_id": "5a189590",
+      "topic": "pricing higher than store",
+      "total": 1
+    },
+    {
+      "topic_id": "5ab15bb3",
+      "topic": "account locked after attempts",
+      "total": 1
+    },
+    {
+      "topic_id": "5d2bab81",
+      "topic": "poor app interface",
+      "total": 1
+    },
+    {
+      "topic_id": "5fd11f99",
+      "topic": "fake or misleading offers",
+      "total": 1
+    },
+    {
+      "topic_id": "619c08ea",
+      "topic": "delivery charges discrepancy",
+      "total": 1
+    },
+    {
+      "topic_id": "61eb1310",
+      "topic": "unauthorized order emails",
+      "total": 1
+    },
+    {
+      "topic_id": "61ef240d",
+      "topic": "company dishonesty",
+      "total": 1
+    },
+    {
+      "topic_id": "628abec6",
+      "topic": "restore in-app chat support",
+      "total": 1
+    },
+    {
+      "topic_id": "63e185f0",
+      "topic": "restaurant discovery features praised",
+      "total": 1
+    },
+    {
+      "topic_id": "64ab491d",
+      "topic": "app design praise",
+      "total": 1
+    },
+    {
+      "topic_id": "66e30fd3",
+      "topic": "super app branding",
+      "total": 1
+    },
+    {
+      "topic_id": "679c8f8c",
+      "topic": "partner payout fraud",
+      "total": 1
+    },
+    {
+      "topic_id": "67b884b3",
+      "topic": "melted or damaged order",
+      "total": 1
+    },
+    {
+      "topic_id": "6b7cf156",
+      "topic": "inflated menu pricing",
+      "total": 1
+    },
+    {
+      "topic_id": "6c5c6302",
+      "topic": "instamart inaccessible or outage",
+      "total": 1
+    },
+    {
+      "topic_id": "6c98510a",
+      "topic": "performance improvement request",
+      "total": 1
+    },
+    {
+      "topic_id": "6dc349e3",
+      "topic": "lack of exclusive coupons",
+      "total": 1
+    },
+    {
+      "topic_id": "6e42f7f6",
+      "topic": "priority delivery delay after fee",
+      "total": 1
+    },
+    {
+      "topic_id": "7075a891",
+      "topic": "service quality praise",
+      "total": 1
+    },
+    {
+      "topic_id": "70ddfe5e",
+      "topic": "instamart pickup request",
+      "total": 1
+    },
+    {
+      "topic_id": "72264a00",
+      "topic": "billing amount mismatch",
+      "total": 1
+    },
+    {
+      "topic_id": "72438669",
+      "topic": "order cancellation option request",
+      "total": 1
+    },
+    {
+      "topic_id": "73c0ee48",
+      "topic": "cash on delivery availability",
+      "total": 1
+    },
+    {
+      "topic_id": "754b86aa",
+      "topic": "order stolen or lost",
+      "total": 1
+    },
+    {
+      "topic_id": "76465ac9",
+      "topic": "competitive pricing praise",
+      "total": 1
+    },
+    {
+      "topic_id": "774947ad",
+      "topic": "extra fees added",
+      "total": 1
+    },
+    {
+      "topic_id": "776ffb2f",
+      "topic": "address or map issues",
+      "total": 1
+    },
+    {
+      "topic_id": "778091d5",
+      "topic": "hair in food",
+      "total": 1
+    },
+    {
+      "topic_id": "780d1af8",
+      "topic": "limited delivery coverage",
+      "total": 1
+    },
+    {
+      "topic_id": "79d0adc4",
+      "topic": "job request",
+      "total": 1
+    },
+    {
+      "topic_id": "7a30e8c6",
+      "topic": "issue unresolved by support",
+      "total": 1
+    },
+    {
+      "topic_id": "7a8d7782",
+      "topic": "stale or expired food",
+      "total": 1
+    },
+    {
+      "topic_id": "7aaccda1",
+      "topic": "poor customer support",
+      "total": 1
+    },
+    {
+      "topic_id": "7c7117d3",
+      "topic": "menu navigation blocked",
+      "total": 1
+    },
+    {
+      "topic_id": "7cb3d76d",
+      "topic": "account deactivation refund",
+      "total": 1
+    },
+    {
+      "topic_id": "7eabbff8",
+      "topic": "inadequate resolution or compensation",
+      "total": 1
+    },
+    {
+      "topic_id": "7faf7d1b",
+      "topic": "fraudulent charging allegations",
+      "total": 1
+    },
+    {
+      "topic_id": "7fb55d68",
+      "topic": "environment satisfaction",
+      "total": 1
+    },
+    {
+      "topic_id": "806ffbad",
+      "topic": "delivery speed safety",
+      "total": 1
+    },
+    {
+      "topic_id": "807cbd1d",
+      "topic": "platform trust issues",
+      "total": 1
+    },
+    {
+      "topic_id": "8248ac23",
+      "topic": "instamart order issues",
+      "total": 1
+    },
+    {
+      "topic_id": "864344ed",
+      "topic": "untrained delivery agents",
+      "total": 1
+    },
+    {
+      "topic_id": "86ada47d",
+      "topic": "pickup not assigned",
+      "total": 1
+    },
+    {
+      "topic_id": "8b42425f",
+      "topic": "membership service issues",
+      "total": 1
+    },
+    {
+      "topic_id": "8b8c1287",
+      "topic": "payment without delivery",
+      "total": 1
+    },
+    {
+      "topic_id": "8c062b49",
+      "topic": "app performance and maintenance issues",
+      "total": 1
+    },
+    {
+      "topic_id": "8c86a534",
+      "topic": "no feedback or greeting",
+      "total": 1
+    },
+    {
+      "topic_id": "8fa64eef",
+      "topic": "location inconvenience",
+      "total": 1
+    },
+    {
+      "topic_id": "922652f1",
+      "topic": "new vehicle request",
+      "total": 1
+    },
+    {
+      "topic_id": "96601f80",
+      "topic": "chat closed without resolution",
+      "total": 1
+    },
+    {
+      "topic_id": "976d5733",
+      "topic": "long ordering time",
+      "total": 1
+    },
+    {
+      "topic_id": "97f98515",
+      "topic": "damaged item received",
+      "total": 1
+    },
+    {
+      "topic_id": "98232185",
+      "topic": "rude or unhelpful support",
+      "total": 1
+    },
+    {
+      "topic_id": "984ed291",
+      "topic": "fast service and staff",
+      "total": 1
+    },
+    {
+      "topic_id": "9951de9d",
+      "topic": "abusive customer label",
+      "total": 1
+    },
+    {
+      "topic_id": "9b761fd4",
+      "topic": "in-app support unreachable",
+      "total": 1
+    },
+    {
+      "topic_id": "9ba1372f",
+      "topic": "video quality poor",
+      "total": 1
+    },
+    {
+      "topic_id": "9c73843a",
+      "topic": "rumors or misinformation",
+      "total": 1
+    },
+    {
+      "topic_id": "9cf07ec0",
+      "topic": "food taste praise",
+      "total": 1
+    },
+    {
+      "topic_id": "9e692ad8",
+      "topic": "poor customer support",
+      "total": 1
+    },
+    {
+      "topic_id": "9e734978",
+      "topic": "last-minute order cancellation",
+      "total": 1
+    },
+    {
+      "topic_id": "9fc4b1df",
+      "topic": "app or login issues",
+      "total": 1
+    },
+    {
+      "topic_id": "a0b20832",
+      "topic": "no contact with delivery partner",
+      "total": 1
+    },
+    {
+      "topic_id": "a0f3f9a8",
+      "topic": "order cancellation delay",
+      "total": 1
+    },
+    {
+      "topic_id": "a17022ad",
+      "topic": "dine-out deal denied",
+      "total": 1
+    },
+    {
+      "topic_id": "a1c1cb56",
+      "topic": "bad odor in food",
+      "total": 1
+    },
+    {
+      "topic_id": "a3ebb295",
+      "topic": "overcharging or extra fees",
+      "total": 1
+    },
+    {
+      "topic_id": "a3fa9efd",
+      "topic": "excessive charges and gst",
+      "total": 1
+    },
+    {
+      "topic_id": "a4067ba2",
+      "topic": "missing refund",
+      "total": 1
+    },
+    {
+      "topic_id": "a4872014",
+      "topic": "unfair cancellation fee",
+      "total": 1
+    },
+    {
+      "topic_id": "a52e88b9",
+      "topic": "intrusive ads cause uninstall",
+      "total": 1
+    },
+    {
+      "topic_id": "a6ecca5e",
+      "topic": "refund not received",
+      "total": 1
+    },
+    {
+      "topic_id": "ab2bf9b8",
+      "topic": "misleading delivery fee display",
+      "total": 1
+    },
+    {
+      "topic_id": "ad4aaae4",
+      "topic": "late-night delivery issues",
+      "total": 1
+    },
+    {
+      "topic_id": "afaefffe",
+      "topic": "refund delays",
+      "total": 1
+    },
+    {
+      "topic_id": "b1a8193c",
+      "topic": "store hours issues",
+      "total": 1
+    },
+    {
+      "topic_id": "b65f37aa",
+      "topic": "incorrect delivery status",
+      "total": 1
+    },
+    {
+      "topic_id": "b67b1879",
+      "topic": "cold food due to batching",
+      "total": 1
+    },
+    {
+      "topic_id": "b7285e6b",
+      "topic": "food assistance request",
+      "total": 1
+    },
+    {
+      "topic_id": "b7c57214",
+      "topic": "gst invoice delay",
+      "total": 1
+    },
+    {
+      "topic_id": "b862ce4e",
+      "topic": "service quality decline",
+      "total": 1
+    },
+    {
+      "topic_id": "b926df5b",
+      "topic": "product quality issues",
+      "total": 1
+    },
+    {
+      "topic_id": "b93d381e",
+      "topic": "switched to competitor",
+      "total": 1
+    },
+    {
+      "topic_id": "b944885d",
+      "topic": "non-delivery",
+      "total": 1
+    },
+    {
+      "topic_id": "bacf3979",
+      "topic": "customer friendly service",
+      "total": 1
+    },
+    {
+      "topic_id": "bc5daea7",
+      "topic": "cod unavailable at night",
+      "total": 1
+    },
+    {
+      "topic_id": "bebef858",
+      "topic": "delivery partner oversight",
+      "total": 1
+    },
+    {
+      "topic_id": "bf30b1fb",
+      "topic": "account verification without license",
+      "total": 1
+    },
+    {
+      "topic_id": "bf476e22",
+      "topic": "cod billing issues",
+      "total": 1
+    },
+    {
+      "topic_id": "bf8fd707",
+      "topic": "refund process issues",
+      "total": 1
+    },
+    {
+      "topic_id": "c04a0d30",
+      "topic": "service availability request",
+      "total": 1
+    },
+    {
+      "topic_id": "c0f484ee",
+      "topic": "frequent ordering praise",
+      "total": 1
+    },
+    {
+      "topic_id": "c19e3a5c",
+      "topic": "pest infestation concern",
+      "total": 1
+    },
+    {
+      "topic_id": "c1a98baf",
+      "topic": "value for money",
+      "total": 1
+    },
+    {
+      "topic_id": "c2197966",
+      "topic": "subscription order delays",
+      "total": 1
+    },
+    {
+      "topic_id": "c505780d",
+      "topic": "chat ui issues",
+      "total": 1
+    },
+    {
+      "topic_id": "c5a3d3b4",
+      "topic": "delivery partner training request",
+      "total": 1
+    },
+    {
+      "topic_id": "c8c60bbf",
+      "topic": "portion size suitability",
+      "total": 1
+    },
+    {
+      "topic_id": "c8e10a50",
+      "topic": "health impact concerns",
+      "total": 1
+    },
+    {
+      "topic_id": "c9740c5b",
+      "topic": "app crashes",
+      "total": 1
+    },
+    {
+      "topic_id": "c9d25f5b",
+      "topic": "delayed delivery",
+      "total": 1
+    },
+    {
+      "topic_id": "ca610977",
+      "topic": "payment and refund issues",
+      "total": 1
+    },
+    {
+      "topic_id": "caeec082",
+      "topic": "marketing messages opt-out",
+      "total": 1
+    },
+    {
+      "topic_id": "cbcb3051",
+      "topic": "food contamination illness",
+      "total": 1
+    },
+    {
+      "topic_id": "ce0dd03e",
+      "topic": "food contamination or hygiene issues",
+      "total": 1
+    },
+    {
+      "topic_id": "ce461ab2",
+      "topic": "app scam or fraud",
+      "total": 1
+    },
+    {
+      "topic_id": "cf68e71c",
+      "topic": "comparative pricing advantage",
+      "total": 1
+    },
+    {
+      "topic_id": "d1730f77",
+      "topic": "overcharging or hidden fees",
+      "total": 1
+    },
+    {
+      "topic_id": "d1926bf4",
+      "topic": "minimum order discrimination",
+      "total": 1
+    },
+    {
+      "topic_id": "d26208e3",
+      "topic": "small portion size",
+      "total": 1
+    },
+    {
+      "topic_id": "d2984851",
+      "topic": "restaurant availability request",
+      "total": 1
+    },
+    {
+      "topic_id": "d2ecf9c9",
+      "topic": "delivery partner extra charges",
+      "total": 1
+    },
+    {
+      "topic_id": "d3488d29",
+      "topic": "resolution acknowledged",
+      "total": 1
+    },
+    {
+      "topic_id": "d7e547c4",
+      "topic": "unresolved recurring issues",
+      "total": 1
+    },
+    {
+      "topic_id": "d82673c5",
+      "topic": "staff conduct complaints",
+      "total": 1
+    },
+    {
+      "topic_id": "dc832b76",
+      "topic": "alcohol-free beer promotion",
+      "total": 1
+    },
+    {
+      "topic_id": "dcf2bba6",
+      "topic": "not interested response",
+      "total": 1
+    },
+    {
+      "topic_id": "e048607c",
+      "topic": "feature not discoverable",
+      "total": 1
+    },
+    {
+      "topic_id": "e29e57f5",
+      "topic": "invalid restaurant listing",
+      "total": 1
+    },
+    {
+      "topic_id": "e2a7d6cb",
+      "topic": "negative rating",
+      "total": 1
+    },
+    {
+      "topic_id": "e4d8d56e",
+      "topic": "misdelivery",
+      "total": 1
+    },
+    {
+      "topic_id": "e5261f72",
+      "topic": "reduced membership benefits",
+      "total": 1
+    },
+    {
+      "topic_id": "e704d520",
+      "topic": "wrong delivery location mapping",
+      "total": 1
+    },
+    {
+      "topic_id": "e7e80e9b",
+      "topic": "refund status inquiry",
+      "total": 1
+    },
+    {
+      "topic_id": "e8b54f26",
+      "topic": "marked delivered not received",
+      "total": 1
+    },
+    {
+      "topic_id": "e91a23e2",
+      "topic": "data sharing concerns",
+      "total": 1
+    },
+    {
+      "topic_id": "e9eab150",
+      "topic": "theft during delivery",
+      "total": 1
+    },
+    {
+      "topic_id": "ea8f1f10",
+      "topic": "service satisfaction",
+      "total": 1
+    },
+    {
+      "topic_id": "eb2d1e5d",
+      "topic": "delivery partner language barrier",
+      "total": 1
+    },
+    {
+      "topic_id": "ec36a8a2",
+      "topic": "coupon unavailable misleading ad",
+      "total": 1
+    },
+    {
+      "topic_id": "ed7915df",
+      "topic": "temperature control issues",
+      "total": 1
+    },
+    {
+      "topic_id": "ed8f2270",
+      "topic": "inaccurate eta timer",
+      "total": 1
+    },
+    {
+      "topic_id": "ed9d19a2",
+      "topic": "refund not received",
+      "total": 1
+    },
+    {
+      "topic_id": "ef16e8a0",
+      "topic": "swiggy one delivery radius",
+      "total": 1
+    },
+    {
+      "topic_id": "f10a2fa8",
+      "topic": "missing items or leakage",
+      "total": 1
+    },
+    {
+      "topic_id": "f1569e51",
+      "topic": "refund policy dissatisfaction",
+      "total": 1
+    },
+    {
+      "topic_id": "f170687d",
+      "topic": "location or network delivery failure",
+      "total": 1
+    },
+    {
+      "topic_id": "f28985be",
+      "topic": "high resource usage",
+      "total": 1
+    },
+    {
+      "topic_id": "f2a7ea10",
+      "topic": "app interface and discounts praise",
+      "total": 1
+    },
+    {
+      "topic_id": "f2c72845",
+      "topic": "delivery time manipulation",
+      "total": 1
+    },
+    {
+      "topic_id": "f33b7120",
+      "topic": "missing food items",
+      "total": 1
+    },
+    {
+      "topic_id": "f5da6d23",
+      "topic": "app fails to open",
+      "total": 1
+    },
+    {
+      "topic_id": "f7843949",
+      "topic": "unable to place order",
+      "total": 1
+    },
+    {
+      "topic_id": "fb03fb4e",
+      "topic": "unfair cancellation policy",
+      "total": 1
+    },
+    {
+      "topic_id": "fc5d3c6e",
+      "topic": "unwanted promotional messages",
+      "total": 1
+    },
+    {
+      "topic_id": "fc8c693c",
+      "topic": "restaurant item unavailable",
+      "total": 1
+    },
+    {
+      "topic_id": "fd74c6fa",
+      "topic": "product malfunction",
+      "total": 1
+    },
+    {
+      "topic_id": "fe294c07",
+      "topic": "promotion and cashback issues",
+      "total": 1
+    },
+    {
+      "topic_id": "fe6c0241",
+      "topic": "item out of stock",
+      "total": 1
+    },
+    {
+      "topic_id": "fe9d9d4a",
+      "topic": "partner incentive eligibility",
+      "total": 1
+    },
+    {
+      "topic_id": "ff6ed9c7",
+      "topic": "fast delivery request",
+      "total": 1
+    }
+  ]
+}
