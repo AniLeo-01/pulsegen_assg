@@ -1,6 +1,6 @@
-# PulseGen Assignment - Review Analysis Pipeline
+# TicketBot
 
-An end-to-end pipeline for analyzing app reviews using LLM-powered topic discovery, clustering, and trend analysis.
+An end-to-end pipeline for analyzing app reviews/tickets using LLM-powered topic discovery, clustering, and trend analysis.
 
 ## Overview
 
